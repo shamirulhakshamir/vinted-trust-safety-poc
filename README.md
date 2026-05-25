@@ -1,6 +1,6 @@
-# vinted-trust-safety-poc
+# Trust-Safety-ML-Platform
 
-Proof-of-concept demonstrating ML-driven trust & safety capabilities for a marketplace platform, inspired by Vinted's Trust & Safety challenges.
+An ML platform for marketplace fraud detection, user risk scoring, and content moderation combining gradient boosting, rule-based classification, and composite risk scoring for production trust and safety systems.
 
 ## Modules
 

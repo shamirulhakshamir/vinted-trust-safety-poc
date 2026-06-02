@@ -28,7 +28,7 @@ python -m pytest tests/ -v
 
 ## Project Structure
 ```
-POC_Project/
+trust-safety-ml-platform/
   README.md
   requirements.txt
   src/
